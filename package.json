@@ -1,0 +1,29 @@
+{
+  "name": "cool-terminal",
+  "version": "1.0.0",
+  "description": "A gorgeous, animated Claude Code status line — golden context bar, live 5-hour & weekly usage limits, and rotating anime / dev / motivational quotes pulled fresh from the internet.",
+  "bin": {
+    "cool-terminal-install": "install.js"
+  },
+  "scripts": {
+    "install-statusline": "node install.js",
+    "uninstall-statusline": "node install.js --remove",
+    "fetch-quotes": "node quotes-fetch.js",
+    "preview": "echo '{\"model\":{\"display_name\":\"Opus 4.8 (1M context)\"},\"cost\":{\"total_cost_usd\":1.23},\"context_window\":{\"context_window_size\":1000000,\"used_percentage\":14,\"current_usage\":{\"cache_read_input_tokens\":140000,\"output_tokens\":600}},\"rate_limits\":{\"five_hour\":{\"used_percentage\":52,\"resets_at\":9999999999},\"seven_day\":{\"used_percentage\":23,\"resets_at\":9999999999}}}' | node statusline.js"
+  },
+  "keywords": [
+    "claude-code",
+    "statusline",
+    "terminal",
+    "cli",
+    "anime",
+    "quotes",
+    "ansi",
+    "progress-bar"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {}
+}

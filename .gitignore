@@ -1,0 +1,8 @@
+# runtime throttle marker (created locally when quotes are fetched)
+.quotes-fetched
+
+# os / editor cruft
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
