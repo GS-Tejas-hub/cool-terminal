@@ -212,4 +212,5 @@ Removes only the `statusLine` entry from your settings — everything else is le
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9C7CE2,50:4A90E2,100:F5BE37&height=120&section=footer&animation=fadeIn" width="100%" alt="footer" />
 
+
 </div>
